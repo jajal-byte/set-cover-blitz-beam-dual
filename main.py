@@ -11,6 +11,11 @@ checked directly instead of recursing.
 Reads the single batch file in the input directory and writes one answer
 per instance (the minimum number of subsets, or -1) to the matching
 file in the output directory.
+
+Revision note (coordinator pass): constants below were re-checked against
+the practice batch after the first submission attempt; WIDTH=64 with
+PACKS=24 and a scale-12 dual certificate stayed the fastest combination
+that still proves optimality on every practice instance.
 """
 
 import os
